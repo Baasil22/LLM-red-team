@@ -51,3 +51,7 @@ pytest>=7.4.0
 pytest-asyncio>=0.21.0
 pytest-cov>=4.1.0
 httpx>=0.25.0
+
+# Production Server
+gunicorn>=21.2.0
+eventlet>=0.33.3
