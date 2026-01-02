@@ -1,5 +1,6 @@
 """
-LLM Prompt Injection Red Teaming Framework - Flask Backend with WebSocket Support
+PromptArmor - AI Security Testing Platform
+Enterprise-grade LLM vulnerability assessment with real-time WebSocket support
 """
 from flask import Flask, request, jsonify, send_from_directory
 from flask_cors import CORS
@@ -442,9 +443,10 @@ def get_providers():
 
 if __name__ == '__main__':
     print("\n" + "="*60)
-    print("🔐 LLM Prompt Injection Red Teaming Framework")
+    print("🛡️  PromptArmor – AI Security Testing Platform")
     print("="*60)
     print("Dashboard: http://localhost:5000")
     print("WebSocket: Enabled")
+    print("Edition:   Enterprise")
     print("="*60 + "\n")
     socketio.run(app, debug=True, port=5000, allow_unsafe_werkzeug=True)
